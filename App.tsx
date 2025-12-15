@@ -1,17 +1,12 @@
 import React from 'react';
 import { 
-  BookOpen, 
   ShieldCheck, 
   AlertCircle, 
   CheckCircle2, 
   Lock, 
-  FileText,
   Ban,
-  ThumbsUp,
   Activity,
   Star,
-  Quote,
-  TrendingDown,
   XCircle
 } from 'lucide-react';
 import { Button } from './components/Button';
